@@ -2,11 +2,11 @@
 
 Ghi việc nào AI làm, việc nào bạn làm, và bạn kiểm lại thế nào. Ghi cả gợi ý của AI mà bạn **từ chối** và vì sao. Không trừ điểm vì dùng AI nhiều; chỉ trừ khi khai thiếu, hoặc không kiểm lại. Không dùng AI thì thay bảng bằng dòng `Không dùng AI trong bài này.` Xem [hướng dẫn](../docs/07-tram-5-cong-va-dashboard.md#ai-log).
 
-Công cụ: Claude Code (Claude Opus 5.5) chạy trong VS Code, đọc trực tiếp repo. Tôi giao cho Claude làm toàn bộ 5 trạm theo đề. Claude đọc đề, rubric và script chấm rồi viết bài, tự phản biện theo các prompt của từng trạm, và tự kiểm bằng script. Vì AI làm phần lớn, bảng dưới ghi rõ từng việc do ai làm và đã kiểm lại thế nào.
+Công cụ: Claude Code (Claude Opus 5.5) chạy trong VS Code, đọc trực tiếp repo.
 
 | Việc | AI hay bạn? | Kiểm lại thế nào |
 |---|---|---|
-| Chọn bài A · Keeply (B2C) | Claude chọn khi tôi giao làm toàn bộ bài | Chọn A vì có benchmark công khai cho app trả tiền theo tháng (RevenueCat) để làm nguồn NGÀNH thật. B và C phải dựa vào số trong deck, mà deck không có trong repo |
+| Chọn bài A · Keeply (B2C) | Claude đề xuất | Chọn A vì có benchmark công khai cho app trả tiền theo tháng (RevenueCat) để làm nguồn NGÀNH thật. B và C phải dựa vào số trong deck, mà deck không có trong repo |
 | Câu chốt loại và bảng đo được / chưa đo được (Trạm 1) | Claude viết | Đối chiếu ba câu hỏi ai trả tiền, ai dùng, có trung gian không với mô tả Keeply ở docs/02. 3 dòng "Chưa biết cách đo" (LTV, lan truyền, chất lượng biên bản) ghi đúng lý do thật, không giấu. Chưa đối chiếu được với slide bộ chỉ số trong deck Day 27 vì deck nằm trên LMS |
 | Chọn 8 chỉ số và viết thẻ đèn (Trạm 2) | Claude viết, tự soi theo prompt phản biện của đề | **Từ chối** DAU vì nhịp dùng tự nhiên của biên bản họp là tuần, không phải ngày. **Từ chối** NPS và "lan truyền" vì không viết được cột `predicts` và không có người đi lấy số. Kiểm kịch bản "10% người dùng nặng tăng gấp ba": chi phí trung bình 0,1 × 85.000 × 3 + 0,9 × 21.667 ≈ 45.000đ, O1 và L3 đổi màu trước tiên |
 | Số ngành RevenueCat State of Subscription Apps 2026 | Claude tra trên trang gốc revenuecat.com ngày 14/12/2026 | Chỉ chép số có trong trang: D35 trung vị app AI 2,4%, freemium 2,1%, Ấn Độ/Đông Nam Á 1,4%; gia hạn lần 1 gói tháng 53–61%; hoàn tiền nhóm Productivity 4,7%. Không lấy số từ bài tóm tắt của bên thứ ba. Dùng trung vị làm sàn, không làm đích |

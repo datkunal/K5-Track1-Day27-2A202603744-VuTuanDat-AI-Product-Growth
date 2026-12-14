@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L2 · Người trả tiền mới còn dùng tuần 2 (ngưỡng đỏ < 53%) đang XÁM vì tháng đầu chưa tách được người trả tiền; sẽ có số ngày 21/12/2026, còn giữ chân tuần 2 của mọi người dùng đã rơi từ 46% (Đợt 1) xuống 33% (Đợt 3, sau chiến dịch quảng cáo lớn).
+- Luật chạy đầu tiên: Luật 1 (L2) là luật dự kiến chạy đầu tiên, nhưng chưa luật nào đủ điều kiện theo Khối 2 vì chỉ O2 có số và đang XANH (610 ÷ 12.000 ≈ 5,1% > 2,4%); riêng guardrail gói miễn phí đã vượt: 9.000 × 2.500đ ÷ 610 ≈ 36.885đ mỗi người trả tiền, gấp 6 lần trần 6.000đ.
+- Tôi sẽ KHÔNG: tăng ngân sách quảng cáo hay chạy thêm một chiến dịch lớn như Đợt 3 để bù số người trả tiền, và không giảm giá kỳ 2 cho người chưa dùng (vế KHÔNG THÌ của Luật 1).

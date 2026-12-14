@@ -41,7 +41,7 @@ Mỗi cổng đúng **một** chỉ số gác cổng, một ngưỡng có số, 
 
 | Cổng | Chỉ số | Ngưỡng | Bằng chứng | Nếu trượt |
 |---|---|---|---|---|
-| Ngày 30 | Chênh lệch tỷ lệ gia hạn lần 1 giữa người trả tiền có dùng và không dùng ở tuần 2 (kiểm đèn bật trước có thật báo trước gia hạn không) | ≥ 15 điểm % trên ≥ 200 người trả tiền lần đầu (sai số chuẩn của hiệu ≈ 7,2 điểm %, nên 15 là khoảng 2 lần sai số) | File cohort nối cổng thanh toán với bảng sự kiện, xuất ngày 13/01/2027, kèm ghi chép 15 cuộc gọi của Luật 1 | FIX: đổi định nghĩa đèn bật trước thành "≥ 2 cuộc họp được ghi trong 14 ngày đầu" và đo lại ở cổng ngày 60 |
+| Ngày 30 | Chênh lệch % gia hạn lần 1 giữa người trả tiền có dùng và không dùng ở tuần 2 (kiểm đèn bật trước có thật báo trước gia hạn không) | ≥ 15 điểm % trên ≥ 200 người trả tiền lần đầu (sai số chuẩn của hiệu ≈ 7,2 điểm %, nên 15 là khoảng 2 lần sai số) | File cohort nối cổng thanh toán với bảng sự kiện, xuất ngày 13/01/2027, kèm ghi chép 15 cuộc gọi của Luật 1 | FIX: đổi định nghĩa đèn bật trước thành "≥ 2 cuộc họp được ghi trong 14 ngày đầu" và đo lại ở cổng ngày 60 |
 | Ngày 60 | O3 · Gia hạn lần 1 (gói tháng) | ≥ 53% trên ≥ 400 người trả tiền lần đầu | Báo cáo gia hạn của cổng thanh toán, xuất ngày 12/02/2027 | FIX (lần duy nhất cho O3): chạy đủ Luật 1 và Luật 4 thêm 30 ngày; trượt tiếp ở ngày 90 thì xét theo kill criteria |
 | Ngày 90 | G2 · Thời gian hoàn vốn CAC | ≤ 6,0 tháng tính trên tháng thứ 3 | Bảng kinh tế đơn vị tháng 3: chi tiêu từ trình quản lý quảng cáo, hoá đơn nhà cung cấp mô hình, doanh thu cổng thanh toán | PIVOT: chuyển bán chính sang gói năm và gói dùng nặng ≥ 155.000đ, cắt quảng cáo xuống mức CAC ≤ 420.000đ |
 
